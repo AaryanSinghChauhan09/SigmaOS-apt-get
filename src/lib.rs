@@ -104,7 +104,10 @@ mod tests {
 
     #[test]
     fn parse_update_and_dist_upgrade() {
-        assert_eq!(AptCommand::parse(&args(&["update"])), Ok(AptCommand::Update));
+        assert_eq!(
+            AptCommand::parse(&args(&["update"])),
+            Ok(AptCommand::Update)
+        );
         assert_eq!(
             AptCommand::parse(&args(&["dist-upgrade"])),
             Ok(AptCommand::DistUpgrade)
