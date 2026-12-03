@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-apt-get — apt-get-style command-line parsing, Debian-inspired.
 //!
 //! Parses argv into a typed `AptCommand`. Fail-fast: unknown commands,
