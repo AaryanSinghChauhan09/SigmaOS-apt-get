@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-apt-get — apt-get-compatible command line.
 //!
 //! Parses argv into the typed `AptCommand` model (fail-fast on unknown
