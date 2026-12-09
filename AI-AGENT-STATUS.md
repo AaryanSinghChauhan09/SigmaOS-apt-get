@@ -8,16 +8,16 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-apt-get
 - **Description:** apt-get command parser (update/install/remove/upgrade) with dry-run + error model.
-- **Implementation:** Rust crate — 2 source file(s), ~255 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~749 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
-- **Working tree:** clean
+- **Last commit:** feat: full apt-get command set + option model (2026-12-09)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-apt-get.git
-- **Unpushed commits:** 2
+- **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** component
@@ -33,6 +33,10 @@ Inspired by: Debian apt
   conventions where applicable — maintainer-script ordering
   (preinst/postinst/prerm/postrm), conffile handling,
   menu/doc registration, and clean upgrade/downgrade paths.
+- apt family: honor `deb`/`deb-src` sources.list syntax
+  (incl. `[options]` and deb822 `.sources`), the
+  `/var/lib/apt/lists` index layout, `Acquire::<method>::*`
+  config keys, and InRelease/By-Hash verification semantics.
 Fleet-wide rules (apply to every change in this repo):
 
 - SigmaOS-native code and docs only — no upstream project references;
