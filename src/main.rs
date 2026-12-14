@@ -9,9 +9,7 @@ use std::process::{exit, Command};
 
 use sigmaos_apt_get::{AptCommand, AptInvocation};
 
-fn usage() -> ! {
-    eprintln!(
-        "usage: apt-get [options] <command> [packages...]\n\
+const USAGE: &str = "usage: apt-get [options] <command> [packages...]\n\
          \n\
          commands: update, upgrade, dist-upgrade, dselect-upgrade,\n\
          \x20 install, remove, purge, reinstall, source, download,\n\
@@ -25,15 +23,22 @@ fn usage() -> ! {
          \x20 --allow-unauthenticated, -m/--ignore-missing,\n\
          \x20 --no-install-recommends, --no-install-suggests,\n\
          \x20 --automatic-remove, --purge, -t/--target-release,\n\
-         \x20 -c/--config-file, -o/--option, --"
-    );
-    exit(2);
+         \x20 -c/--config-file, -o/--option, --";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
+    std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn main() {
     let args: Vec<String> = std::env::args().skip(1).collect();
     if args.iter().any(|a| a == "--help" || a == "-h") {
-        usage();
+        help();
     }
     let inv = match AptInvocation::parse(&args) {
         Ok(v) => v,
