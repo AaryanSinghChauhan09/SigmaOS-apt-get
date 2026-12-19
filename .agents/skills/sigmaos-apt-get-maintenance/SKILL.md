@@ -1,6 +1,6 @@
 ---
 name: sigmaos-apt-get-maintenance
-description: Maintain SigmaOS-apt-get (system): apt-get command parser (update/install/remove/upgrade) with dry-run + error model.
+description: "Maintain SigmaOS-apt-get (system): apt-get command parser (update/install/remove/upgrade) with dry-run + error model."
 ---
 
 # SigmaOS-apt-get Maintenance & Parity Skill
