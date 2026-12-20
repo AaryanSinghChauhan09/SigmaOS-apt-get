@@ -1,6 +1,6 @@
 # SigmaOS-apt-get
 
-No GitHub description is set; component scope remains unclassified.
+apt-get command parser (update/install/remove/upgrade) with dry-run + error model.
 
 - **Category:** Package Management
 - **Engine:** package_manager
