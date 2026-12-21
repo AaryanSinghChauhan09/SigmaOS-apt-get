@@ -7,7 +7,7 @@ description = "apt-get command parser (update/install/remove/upgrade) with dry-r
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-apt-get"]
 depends_on = []
 
 [maturity]
