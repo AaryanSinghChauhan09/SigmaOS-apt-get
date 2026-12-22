@@ -3,7 +3,7 @@ name = "sigmaos_apt_get"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS apt-get component"
+description = "apt-get command parser (update/install/remove/upgrade) with dry-run + error model."
 
 [dependencies]
 
