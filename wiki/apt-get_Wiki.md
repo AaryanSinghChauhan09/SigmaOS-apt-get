@@ -4,7 +4,7 @@ apt-get command parser (update/install/remove/upgrade) with dry-run + error mode
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-apt-get`
 - **Maturity:** Implemented
 - **Language:** rust
 
